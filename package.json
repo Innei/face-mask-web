@@ -28,7 +28,7 @@
     "@remixicon/react": "4.6.0",
     "@tanstack/react-query": "5.80.6",
     "clsx": "2.1.1",
-    "es-toolkit": "1.39.3",
+    "es-toolkit": "1.53.1",
     "eslint-plugin-tailwindcss": "npm:@hyoban/eslint-plugin-tailwindcss@4.0.0-alpha.12",
     "face-api.js": "0.22.2",
     "foxact": "0.2.45",
